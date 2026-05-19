@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Phone + Watch" type="CompoundRunConfigurationType" factoryName="Compound Run Configuration">
+    <toRun name="mobile" type="AndroidRunConfigurationType" />
+    <toRun name="app" type="AndroidRunConfigurationType" />
+    <method v="2" />
+  </configuration>
+</component>

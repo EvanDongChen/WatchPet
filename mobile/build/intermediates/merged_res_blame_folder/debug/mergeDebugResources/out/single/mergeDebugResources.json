@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.watchpet.mobile-debug-51:/xml_wearable_app_desc.xml.flat",
+        "source": "com.example.watchpet.mobile-main-53:/xml/wearable_app_desc.xml"
+    },
+    {
+        "merged": "com.example.watchpet.mobile-debug-51:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.watchpet.mobile-main-53:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.watchpet.mobile-debug-51:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.watchpet.mobile-main-53:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.watchpet.mobile-debug-51:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.watchpet.mobile-main-53:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.watchpet.mobile-debug-51:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.watchpet.mobile-main-53:/drawable/ic_launcher_background.xml"
+    }
+]

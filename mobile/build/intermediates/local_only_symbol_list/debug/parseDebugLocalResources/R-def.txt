@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string color_send_failed
+string color_sent
+string sync_with_watch
+string tile_color_subtitle
+string tile_color_title
+string watch_connected
+string watch_not_connected
+style Theme.WatchPet
+xml wearable_app_desc

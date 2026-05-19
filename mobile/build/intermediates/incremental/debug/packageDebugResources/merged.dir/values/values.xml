@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WatchPet</string>
+    <string name="color_send_failed">Could not sync. Check your watch connection and try again.</string>
+    <string name="color_sent">Tile color synced</string>
+    <string name="sync_with_watch">Sync with watch</string>
+    <string name="tile_color_subtitle">Pick a color, then sync it to your watch tile.</string>
+    <string name="tile_color_title">Watch tile color</string>
+    <string name="watch_connected">Watch connected</string>
+    <string name="watch_not_connected">No watch connected</string>
+    <style name="Theme.WatchPet" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
